@@ -6,14 +6,14 @@ type Cell = { row: number; col: number };
 type Direction = 'horizontal' | 'vertical' | 'diagonal';
 
 const allWords = [
-'WARDEN','PROTOCOL', 'GALXE',
-'AI', 'VERIFIABLE', 'COMPOSABLE', 'MODULAR',
-'INTEROPERABLE', 'PERMISSIONLESS', 'CUSTODIAL', 'AUTONOMOUS',
-'DECENTRALIZED', 'PROVABLE', 'TRUSTED', 'SOVEREIGN',
-'PROGRAMMABLE', 'EXTENSIBLE', 'INTELLIGENT', 'ASYNCHRONOUS', 'EXECUTABLE',
- 'STANDARDIZED', 'INFERENCE', 'ADAPTIVE', 'STATISTICAL',
-'DYNAMIC', 'REASONING', 'AGENTI'
-
+'SENTIENT','OPEN', 'GLOBAL', 'FUTURE', 'UTILITY', 'MISSION',
+'GRID', 'AGENTS', 'MODELS', 'SEARCH', 'COMPUTE',
+'ROMA', 'DOBBY', 'LIBRARY', 'TOOLS', 'SOURCE',
+'NETWORK', 'WORKFLOW', 'COMPOSE', 'TOKEN', 'STAKING',
+'REWARD', 'PAYMENT', 'REVENUE', 'EMISSION', 'VOTING',
+'SHARING', 'REPS', 'YIELD', 'BUILDER', 'PARTNER',
+'CURATOR', 'SUPPORT', 'MESSARI', 'NAPKIN', 'KAITO',
+'CALDO', 'EXA', 'RESEARCH', 'HUMANITY'
 ];
 
 const generateWordGrid = (size: number, count: number) => {
@@ -201,7 +201,7 @@ function WordSearch() {
   return (
     <div className="game-container">
       <h1 className="game-title">
-        <span className="highlight">Warden</span> Trace
+        <span className="highlight">Sentient</span> Trace
       </h1>
 
       <div
@@ -272,7 +272,7 @@ function WordSearch() {
       </button>
 
       <footer className="footer">
-        Made with 💚 by{' '}
+        Innovated with 🤍 by{' '}
         <a href="https://x.com/snicholasxiv" target="_blank" rel="noopener noreferrer">
           @Bandz (✧ᴗ✧)
         </a>

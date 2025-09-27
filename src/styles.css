@@ -7,7 +7,7 @@
   
   .loading-container {
     height: 100vh;
-    background-color: #caff93;
+    background-color: #fc698e;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -68,7 +68,7 @@
     color: white;
   }
   .highlight {
-    color: #caff93;
+    color: #fc698e;
     /* font-family: "WT Skrappa Roman"; */
   
   }
@@ -169,8 +169,8 @@
   }
   
   .cell.selected {
-    background: linear-gradient(135deg, #caff93, #caff93);
-    color: #000;
+    background: linear-gradient(135deg, #fc698e, #fc698e);
+    color: #fff;
     border-radius: 20px;
   }
   .targets {
@@ -193,8 +193,8 @@
     font-size: 14px;
   }
   .word-list span.found {
-    background: #caff93; /* Highlight found word */
-    color: #000;
+    background: #fc698e; /* Highlight found word */
+    color: #fff;
     font-weight: 700;
   }
   
@@ -228,8 +228,8 @@
   }
   
   .start-btn {
-    background: #caff93;
-    color: #000;
+    background: #fc698e;
+    color: #fff;
     border: none;
     padding: 10px 16px;
     font-size: 16px;
@@ -254,7 +254,7 @@
   }
   
   .footer a {
-    color: #caff93;
+    color: #fc698e;
     text-decoration: none;
     font-weight: 500;
   }
